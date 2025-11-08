@@ -1,0 +1,13 @@
+package com.example.homerentalapp.dto;
+
+import java.time.LocalDate;
+
+import lombok.Getter;
+import lombok.Setter;
+
+@Getter
+@Setter
+public class BookingRequestDTO {
+    private LocalDate startDate;
+    private LocalDate endDate;
+}
